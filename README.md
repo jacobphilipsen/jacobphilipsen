@@ -15,6 +15,6 @@ You can try small versions of some of these on [my site](https://philipsenjacob.
 
 **Work with me**
 
-Taking first projects from April 2027, in French, Dutch or English. If a process eats your team's week, [tell me about it](https://philipsenjacob.com).
+I'm open to any opportunity and happy to talk, in French, Dutch or English.
 
 [philipsenjacob.com](https://philipsenjacob.com) · [LinkedIn](https://www.linkedin.com/in/jacobphilipsen/)
